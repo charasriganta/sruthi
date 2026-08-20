@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charasri | AI Creative Designer & CS Student Portfolio</title>
+  <meta name="description" content="Portfolio of Charasri - Aspiring AI Creative Designer & B.Tech CS (AI & Data Science) Student. Technical programming meets visual storytelling.">
+  <meta name="keywords" content="Charasri, AI Creative Designer, B.Tech AI Data Science, Video Editor, Python, Java, Web Development, Portfolio">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-sparkle">✨</span>
+        <span class="brand-name">Charasri</span>
+        <span class="brand-badge">AI & Creative</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Work & Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button id="resume-nav-btn" class="btn-sm btn-outline-nav">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          Resume
+        </button>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark theme">
+          <span class="sun-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          </span>
+          <span class="moon-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+        </button>
+
+        <!-- Mobile Menu Hamburger -->
+        <button id="mobile-toggle" class="mobile-toggle" aria-label="Open mobile navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-status-pill animate-fade-in">
+            <span class="status-dot"></span>
+            <span>Open for Creative & AI Internship Roles</span>
+          </div>
+
+          <h1 class="hero-title animate-slide-up">
+            Hi, I'm <span class="gradient-text">CHARASRI</span>
+          </h1>
+
+          <div class="hero-role-wrapper animate-slide-up delay-1">
+            <span class="role-static">I am an&nbsp;</span>
+            <span id="typewriter" class="role-typewriter"></span>
+            <span class="cursor">|</span>
+          </div>
+
+          <p class="hero-desc animate-slide-up delay-2">
+            3rd-Year B.Tech Computer Science (AI & Data Science) student bridging the world of 
+            <strong class="highlight">technical programming</strong> with <strong class="highlight">visual storytelling, short-form video craft, and generative AI</strong>.
+          </p>
+
+          <div class="hero-cta-group animate-slide-up delay-3">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              <span>Get In Touch</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+            <button id="hero-resume-btn" class="btn btn-subtle">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              <span>View Resume</span>
+            </button>
+          </div>
+
+          <!-- Social Quick Links -->
+          <div class="hero-socials animate-slide-up delay-4">
+            <a href="https://instagram.com/charasri_diaries" target="_blank" rel="noopener noreferrer" class="social-pill" title="Instagram: @charasri_diaries">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@charasri_diaries</span>
+            </a>
+            <a href="https://linkedin.com/in/charasri" target="_blank" rel="noopener noreferrer" class="social-pill" title="LinkedIn Profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:charasri.creatives@example.com" class="social-pill" title="Email Charasri">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Floating Holographic Card -->
+        <div class="hero-visual animate-fade-in delay-2">
+          <div class="hero-card-glow"></div>
+          <div class="hero-glass-card">
+            <div class="card-header-bar">
+              <div class="mac-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="card-header-title">charasri_core_profile.json</div>
+            </div>
+            
+            <div class="avatar-showcase">
+              <div class="avatar-ring">
+                <div class="avatar-graphic">
+                  <span class="avatar-initials">CS</span>
+                  <div class="avatar-badge-ai">AI</div>
+                </div>
+              </div>
+              <div class="avatar-info">
+                <h3>Charasri</h3>
+                <p>Creative AI Technologist</p>
+                <div class="mini-tags">
+                  <span class="mini-tag">3rd Year B.Tech</span>
+                  <span class="mini-tag">AI & Data Science</span>
+                  <span class="mini-tag">Creator</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Highlights Box -->
+            <div class="card-features-list">
+              <div class="feature-item">
+                <div class="feature-icon violet">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                </div>
+                <div>
+                  <h4>Generative AI & Prompting</h4>
+                  <p>AI-assisted workflow & visual ideation</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon cyan">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+                </div>
+                <div>
+                  <h4>Visual Storytelling & Reels</h4>
+                  <p>Beat-matched cuts, color styling & transitions</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon rose">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </div>
+                <div>
+                  <h4>Core CS & Web Development</h4>
+                  <p>Python, Java, SQL, HTML & CSS fundamentals</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-status-bar">
+              <span class="pulsing-circle"></span>
+              <span>Available for 2026/2027 Internships</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Counter Strip -->
+      <div class="stats-strip">
+        <div class="container stats-container">
+          <div class="stat-card">
+            <div class="stat-num" data-target="3">3rd</div>
+            <div class="stat-label">Year B.Tech CS (AI & DS)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="100">100+</div>
+            <div class="stat-label">Short-Form Video Edits</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="2">2+</div>
+            <div class="stat-label">Industry Certifications</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="100">100%</div>
+            <div class="stat-label">Creative & Tech Blend</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">WHO I AM</span>
+          <h2 class="section-title">Where Technical Logic Meets <span class="gradient-text">Visual Artistry</span></h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Column: Biography & Story -->
+          <div class="about-bio-card glass-panel">
+            <h3 class="card-title">
+              <span class="icon-bubble">💡</span>
+              Professional Summary
+            </h3>
+            <p class="about-text">
+              I am a <strong>third-year B.Tech student in Computer Science (Artificial Intelligence & Data Science)</strong> with a strong passion for transforming complex technical concepts and everyday moments into captivating visual stories.
+            </p>
+            <p class="about-text">
+              I independently manage and scale an Instagram content page (<a href="https://instagram.com/charasri_diaries" target="_blank" class="text-link">@charasri_diaries</a>) end-to-end — planning, shooting, editing, and publishing short-form video using modern mobile and AI-assisted creative tools.
+            </p>
+            <p class="about-text">
+              By combining algorithmic problem-solving in <strong>Python, Java, and Data Structures</strong> with intuitive creative design and generative AI prompting, I bring a unique dual perspective to design and development.
+            </p>
+
+            <div class="about-pill-list">
+              <span class="badge badge-accent">🎯 Fast Learner</span>
+              <span class="badge badge-accent">🎬 Visual Storyteller</span>
+              <span class="badge badge-accent">🤖 AI Explorer</span>
+              <span class="badge badge-accent">📐 Design-Minded Coder</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Dual Pillars Card -->
+          <div class="about-pillars">
+            <div class="pillar-card glass-panel">
+              <div class="pillar-icon-box gradient-bg-violet">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"></path><path d="M12 6v6l4 2"></path></svg>
+              </div>
+              <div class="pillar-content">
+                <h4>Creative Storytelling & Social Brand</h4>
+                <p>Directing beat-synced cuts, seamless transitions, typography hooks, color styling, and audience engagement strategies for modern digital media.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-panel">
+              <div class="pillar-icon-box gradient-bg-cyan">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+              </div>
+              <div class="pillar-content">
+                <h4>AI & Data Science Engineering</h4>
+                <p>Grounded in Data Structures, Database Management (SQL), Python programming, and understanding core AI algorithms to fuel next-gen interfaces.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card glass-panel">
+              <div class="pillar-icon-box gradient-bg-rose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <div class="pillar-content">
+                <h4>Targeting Creative AI Internships</h4>
+                <p>Actively looking for impactful internship roles at forward-thinking design studios, tech companies, and digital agencies at the crossroads of AI and design.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">MY TOOLKIT</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Core Competencies</span></h2>
+          <p class="section-description">A balanced mix of technical programming, creative direction, and AI workflow tools.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Skill Category 1: AI & Creative Skills -->
+          <div class="skill-category-card glass-panel">
+            <div class="skill-card-top">
+              <div class="cat-icon-wrap cat-violet">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <div>
+                <h3>AI & Creative Direction</h3>
+                <span class="cat-tag">Visual Storytelling & GenAI</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Short-Form Video (Reels) Editing</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-violet" style="width: 92%"></div>
+                </div>
+                <p class="skill-subdetail">Clip sequencing, beat-synced cuts, transitions, color grading</p>
+              </div>
+
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Generative AI & Prompt Engineering</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-violet" style="width: 88%"></div>
+                </div>
+                <p class="skill-subdetail">AI-assisted visual generation & prompt refinement</p>
+              </div>
+
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Visual Identity & Aesthetic Layout</span>
+                  <span class="skill-level">Advanced</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-violet" style="width: 90%"></div>
+                </div>
+                <p class="skill-subdetail">Cohesive page aesthetic, moodboarding, color palettes</p>
+              </div>
+
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Hook & Caption Copywriting</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-violet" style="width: 85%"></div>
+                </div>
+                <p class="skill-subdetail">Audience engagement, relatable messaging, shareability</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category 2: Technical & Programming -->
+          <div class="skill-category-card glass-panel">
+            <div class="skill-card-top">
+              <div class="cat-icon-wrap cat-cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <div>
+                <h3>Technical & Coding</h3>
+                <span class="cat-tag">Languages & Web Tech</span>
+              </div>
+            </div>
+
+            <div class="skill-items-list">
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-level">Certified</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-cyan" style="width: 85%"></div>
+                </div>
+                <p class="skill-subdetail">Data handling, scripting, AI logic, algorithms</p>
+              </div>
+
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-level">Certified</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-cyan" style="width: 82%"></div>
+                </div>
+                <p class="skill-subdetail">Object-oriented programming, data structures, record systems</p>
+              </div>
+
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">Web Development (HTML5, CSS3, JS)</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-cyan" style="width: 88%"></div>
+                </div>
+                <p class="skill-subdetail">Responsive UI layouts, modern styling, interactive front-ends</p>
+              </div>
+
+              <div class="skill-bar-unit">
+                <div class="skill-info">
+                  <span class="skill-name">SQL & Databases</span>
+                  <span class="skill-level">Proficient</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill fill-cyan" style="width: 80%"></div>
+                </div>
+                <p class="skill-subdetail">Relational queries, schema design, database management</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skill Category 3: Core CS & Academic Foundations -->
+          <div class="skill-category-card glass-panel">
+            <div class="skill-card-top">
+              <div class="cat-icon-wrap cat-rose">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+              </div>
+              <div>
+                <h3>Academic & Core CS</h3>
+                <span class="cat-tag">B.Tech Curriculum Core</span>
+              </div>
+            </div>
+
+            <div class="coursework-badges">
+              <div class="badge-card">
+                <span class="badge-icon">⚡</span>
+                <div class="badge-text">
+                  <strong>Data Structures</strong>
+                  <p>Arrays, Trees, Graphs, Complexity Analysis</p>
+                </div>
+              </div>
+
+              <div class="badge-card">
+                <span class="badge-icon">🧠</span>
+                <div class="badge-text">
+                  <strong>AI & Data Science Core</strong>
+                  <p>Machine learning fundamentals, predictive intuition</p>
+                </div>
+              </div>
+
+              <div class="badge-card">
+                <span class="badge-icon">🗄️</span>
+                <div class="badge-text">
+                  <strong>Database Management (DBMS)</strong>
+                  <p>Relational modeling, normalization & SQL querying</p>
+                </div>
+              </div>
+
+              <div class="badge-card">
+                <span class="badge-icon">🌐</span>
+                <div class="badge-text">
+                  <strong>Web Fundamentals</strong>
+                  <p>DOM architecture, responsive UI & CSS animations</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work & Projects Showcase -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">PORTFOLIO WORK</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects & Creations</span></h2>
+          <p class="section-description">A curated selection of technical applications, creative web designs, and social media storytelling.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="creative">AI & Creative Content</button>
+          <button class="filter-btn" data-filter="tech">Software & Web</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid" id="projects-grid">
+          
+          <!-- Project 1: Content Creation Experience (Instagram Diaries) -->
+          <div class="project-card glass-panel" data-category="creative">
+            <div class="project-preview-box reel-preview-style">
+              <div class="reel-badge">
+                <span class="live-dot"></span> Reel Creator Showcase
+              </div>
+              <div class="reel-mockup-screen">
+                <div class="reel-ambient-bg"></div>
+                <div class="reel-overlay-content">
+                  <div class="reel-profile-bar">
+                    <div class="mini-avatar">CS</div>
+                    <span>charasri_diaries</span>
+                    <span class="follow-pill">Follow</span>
+                  </div>
+                  <div class="reel-caption-peek">
+                    <p class="reel-hook">✨ "Turning raw footage into cinematic aesthetic stories..."</p>
+                    <div class="music-tag">🎵 Original Audio • Trending Beat Sync</div>
+                  </div>
+                </div>
+                <!-- Interactive play hover trigger -->
+                <div class="play-indicator">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-creative">Content & Video Editing</span>
+                <span class="project-date">Ongoing</span>
+              </div>
+              <h3 class="project-title">Instagram Content Studio (@charasri_diaries)</h3>
+              <p class="project-desc">
+                Creator and editor running an aesthetic short-form video page. Mastered beat-matched cuts, transitions, color grading, on-screen kinetic typography, and high-retention hooks.
+              </p>
+              
+              <div class="tech-stack-pills">
+                <span>Beat-Sync Editing</span>
+                <span>Visual Identity</span>
+                <span>AI Creative Tools</span>
+                <span>Color Grading</span>
+                <span>Hook Writing</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-sm btn-glass open-modal-btn" data-modal="modal-reel">
+                  <span>View Case Study</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </button>
+                <a href="https://instagram.com/charasri_diaries" target="_blank" rel="noopener noreferrer" class="btn-sm btn-subtle">
+                  <span>Instagram</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Photography Webpage -->
+          <div class="project-card glass-panel" data-category="tech">
+            <div class="project-preview-box web-preview-style">
+              <div class="web-browser-bar">
+                <div class="browser-dots">
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                </div>
+                <div class="browser-url">charasri-photography.art</div>
+              </div>
+              <div class="web-mockup-content">
+                <div class="gallery-mock-grid">
+                  <div class="gallery-cell g1"><span>Visual Frame I</span></div>
+                  <div class="gallery-cell g2"><span>Golden Hour</span></div>
+                  <div class="gallery-cell g3"><span>Aesthetic Minimal</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-web">Web Development</span>
+                <span class="project-date">Frontend Project</span>
+              </div>
+              <h3 class="project-title">Aesthetic Photography Showcase Webpage</h3>
+              <p class="project-desc">
+                Designed and built a static showcase webpage to present photography portfolios with modern responsive CSS grid layouts, smooth image hover states, and clean aesthetic typography.
+              </p>
+
+              <div class="tech-stack-pills">
+                <span>HTML5</span>
+                <span>CSS3 Grid/Flex</span>
+                <span>JavaScript</span>
+                <span>Responsive Design</span>
+                <span>Visual UI</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-sm btn-glass open-modal-btn" data-modal="modal-photo">
+                  <span>Explore Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Student Management System -->
+          <div class="project-card glass-panel" data-category="tech">
+            <div class="project-preview-box code-preview-style">
+              <div class="code-editor-header">
+                <div class="mac-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <span class="code-filename">StudentManager.java</span>
+              </div>
+              <div class="code-snippet-body">
+                <pre><code><span class="k">public class</span> <span class="c">StudentManager</span> {
+    <span class="k">private</span> <span class="t">Map</span>&lt;<span class="t">String</span>, <span class="t">Student</span>&gt; records;
+    
+    <span class="k">public void</span> <span class="f">addStudentRecord</span>(<span class="t">Student</span> s) {
+        records.<span class="f">put</span>(s.<span class="f">getId</span>(), s);
+        <span class="t">System</span>.out.<span class="f">println</span>(<span class="s">"✓ Record Added"</span>);
+    }
+}</code></pre>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-software">Software Engineering</span>
+                <span class="project-date">Core Java</span>
+              </div>
+              <h3 class="project-title">Student Management System</h3>
+              <p class="project-desc">
+                Built a Java application to store, search, update, and manage student records efficiently, applying core Object-Oriented Programming (OOP) and Data Structures concepts.
+              </p>
+
+              <div class="tech-stack-pills">
+                <span>Java</span>
+                <span>OOP Architecture</span>
+                <span>Data Structures</span>
+                <span>CRUD Logic</span>
+                <span>Console UI</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-sm btn-glass open-modal-btn" data-modal="modal-sms">
+                  <span>View Details & Code</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Generative AI & Prompt Design Lab -->
+          <div class="project-card glass-panel" data-category="creative">
+            <div class="project-preview-box ai-preview-style">
+              <div class="ai-node-banner">
+                <span class="sparkle-pulse">✨</span>
+                <span>Prompt Engineering & AI Creative Lab</span>
+              </div>
+              <div class="ai-prompt-box">
+                <div class="prompt-chip">Prompt Iteration v3.4</div>
+                <div class="prompt-preview-text">
+                  <code>"cinematic aesthetic lighting, 8k render, futuristic minimal typography, vibrant cyan violet gradient aura..."</code>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-tag tag-ai">AI Innovation</span>
+                <span class="project-date">Research & Creative</span>
+              </div>
+              <h3 class="project-title">Generative AI Prompting & Visual Lab</h3>
+              <p class="project-desc">
+                Experimenting with advanced prompt engineering workflows to generate aesthetic visual assets, storyboards, and short-form video hooks for creative campaigns.
+              </p>
+
+              <div class="tech-stack-pills">
+                <span>Generative AI</span>
+                <span>Prompt Craft</span>
+                <span>Visual Ideation</span>
+                <span>Storyboarding</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="btn-sm btn-glass open-modal-btn" data-modal="modal-ai">
+                  <span>Explore Workflow</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">MY JOURNEY</span>
+          <h2 class="section-title">Education & <span class="gradient-text">Experience</span></h2>
+          <p class="section-description">My academic milestones, content creation leadership, and professional certifications.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-badge-icon badge-violet">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">B.Tech in Computer Science (AI & Data Science)</h3>
+                  <h4 class="timeline-subtitle">Currently in 3rd Year</h4>
+                </div>
+                <span class="timeline-period">Expected Graduation: 2028</span>
+              </div>
+              <p class="timeline-text">
+                Studying core computer science curriculum with a dedicated specialization in Artificial Intelligence and Data Science. Rigorous coursework in algorithms, data structures, machine learning foundations, relational databases, and modern web application development.
+              </p>
+              <div class="timeline-tags">
+                <span>AI & Data Science Core</span>
+                <span>Data Structures</span>
+                <span>Database Management (SQL)</span>
+                <span>Web Fundamentals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-badge-icon badge-cyan">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Creator & Video Editor</h3>
+                  <h4 class="timeline-subtitle">Instagram Content Page (<a href="https://instagram.com/charasri_diaries" target="_blank" class="text-link">@charasri_diaries</a>)</h4>
+                </div>
+                <span class="timeline-period">Ongoing</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Shoot, edit, and publish short-form video content focused on lifestyle, aesthetic visuals, and visual storytelling.</li>
+                <li>Edit using beat-matched cuts, smooth transitions, on-screen typography, and cinematic color grading.</li>
+                <li>Craft engagement-focused hooks and captions designed to maximize viewer retention and shareability.</li>
+                <li>Maintain a consistent visual aesthetic, establishing a recognizable and trusted content identity.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Video Editing</span>
+                <span>Audience Retention</span>
+                <span>Creative Direction</span>
+                <span>Visual Identity</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: Certifications -->
+          <div class="timeline-item">
+            <div class="timeline-badge-icon badge-rose">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            </div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-title">Industry Certifications & Credentials</h3>
+                  <h4 class="timeline-subtitle">Verified Technical Competence</h4>
+                </div>
+                <span class="timeline-period">Certified</span>
+              </div>
+              
+              <div class="certifications-grid">
+                <div class="cert-card">
+                  <div class="cert-icon">☕</div>
+                  <div>
+                    <h5>Java Certification</h5>
+                    <p>Object-Oriented Design, Data Structures & Applications</p>
+                  </div>
+                </div>
+
+                <div class="cert-card">
+                  <div class="cert-icon">🐍</div>
+                  <div>
+                    <h5>Python Certification</h5>
+                    <p>Scripting, Problem Solving & Algorithmic Foundations</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">LET'S CONNECT</span>
+          <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+          <p class="section-description">Interested in collaborating or discussing paid internship opportunities in AI & Creative Design? I'd love to hear from you!</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details Cards -->
+          <div class="contact-info-column">
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box gradient-bg-violet">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <h4>Direct Email</h4>
+                <p class="contact-meta">Fast response within 24 hours</p>
+                <a href="mailto:charasri.creatives@example.com" class="contact-value">charasri.creatives@example.com</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box gradient-bg-rose">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </div>
+              <div>
+                <h4>Instagram Creative Page</h4>
+                <p class="contact-meta">Short-form video & daily edits</p>
+                <a href="https://instagram.com/charasri_diaries" target="_blank" rel="noopener noreferrer" class="contact-value">instagram.com/charasri_diaries</a>
+              </div>
+            </div>
+
+            <div class="contact-card glass-panel">
+              <div class="contact-icon-box gradient-bg-cyan">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div>
+                <h4>LinkedIn Network</h4>
+                <p class="contact-meta">Professional connections & updates</p>
+                <a href="https://linkedin.com/in/charasri" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/charasri</a>
+              </div>
+            </div>
+
+            <div class="location-badge glass-panel">
+              <span class="pin-icon">📍</span>
+              <div>
+                <strong>Location:</strong> India
+                <span class="sub-location">• Open to Remote & Hybrid Roles Worldwide</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Interactive Form -->
+          <div class="contact-form-column glass-panel">
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-desc">Fill out the details below and I'll get back to you promptly.</p>
+            
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="e.g. Alex Smith" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="alex@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject / Opportunity Type</label>
+                <select id="subject" name="subject">
+                  <option value="internship">AI & Creative Design Internship</option>
+                  <option value="freelance">Short-Form Video / Content Project</option>
+                  <option value="collaboration">Creative Collaboration</option>
+                  <option value="other">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="req">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell me about the role, project, or idea..." required></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="btn btn-primary btn-block">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-sparkle">✨</span>
+        <span class="footer-logo">CHARASRI</span>
+        <p>AI Creative Designer & CS Student</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Timeline</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>© 2026 Charasri. Crafted with HTML5, CSS3 & JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Project Detail Modals -->
+  <!-- Modal 1: Reel / Instagram Content -->
+  <div id="modal-reel" class="modal-backdrop">
+    <div class="modal-dialog glass-panel">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="project-tag tag-creative">Case Study</span>
+        <h2>Instagram Content Creation & Editing (@charasri_diaries)</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Overview</h4>
+          <p>End-to-end creative workflow for short-form video on Instagram. This includes scouting visual frames, planning aesthetic storylines, beat-syncing audio cuts, and optimizing for high engagement and watch time.</p>
+        </div>
+        <div class="modal-section">
+          <h4>Key Techniques & Workflow</h4>
+          <ul class="modal-list">
+            <li><strong>Audio-Visual Beat Matching:</strong> Aligning clip transitions, cuts, and text pops precisely with audio beats.</li>
+            <li><strong>Kinetic On-Screen Typography:</strong> Crafting stylized, readable captions and hooks that grab attention within the first 2 seconds.</li>
+            <li><strong>Color Styling & Mood:</strong> Applying cohesive color grades to maintain an aesthetic, cinematic vibe across all reels.</li>
+            <li><strong>AI-Assisted Workflow:</strong> Utilizing generative AI tools for concept ideation, caption generation, and aesthetic prompt testing.</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Links</h4>
+          <a href="https://instagram.com/charasri_diaries" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            Visit @charasri_diaries on Instagram ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Photography Webpage -->
+  <div id="modal-photo" class="modal-backdrop">
+    <div class="modal-dialog glass-panel">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="project-tag tag-web">Frontend Web Project</span>
+        <h2>Photography Showcase Webpage</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Overview</h4>
+          <p>A responsive static web gallery designed specifically for showcasing visual art and photography. The project highlights foundational front-end design skills, structured semantic HTML, and advanced CSS styling.</p>
+        </div>
+        <div class="modal-section">
+          <h4>Key Features & Highlights</h4>
+          <ul class="modal-list">
+            <li><strong>Responsive CSS Grid & Flexbox:</strong> Fluid gallery adapts seamlessly to mobile, tablet, and widescreen desktop monitors.</li>
+            <li><strong>Hover & Lightbox States:</strong> Interactive overlays displaying metadata, aperture, and capture notes on image hover.</li>
+            <li><strong>Clean Aesthetic Layout:</strong> High contrast, balanced whitespace, and minimal distraction to let visuals stand out.</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Technologies Used</h4>
+          <div class="tech-stack-pills">
+            <span>HTML5 Semantic Elements</span>
+            <span>CSS3 Flexbox / Grid</span>
+            <span>JavaScript DOM</span>
+            <span>Responsive Viewports</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Student Management System -->
+  <div id="modal-sms" class="modal-backdrop">
+    <div class="modal-dialog glass-panel">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="project-tag tag-software">Core Java & CS</span>
+        <h2>Student Management System</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Overview</h4>
+          <p>A Java application designed to store, manage, update, and search student academic profiles and coursework. Demonstrates deep understanding of core OOP principles and data structures.</p>
+        </div>
+        <div class="modal-section">
+          <h4>Key Features & Architecture</h4>
+          <ul class="modal-list">
+            <li><strong>CRUD Operations:</strong> Create, Read, Update, and Delete student records with unique ID indexing.</li>
+            <li><strong>Data Structure Utilization:</strong> Utilizes HashMaps and ArrayLists for O(1) average lookup and organized record sorting.</li>
+            <li><strong>Input Validation & Error Handling:</strong> Comprehensive exception handling for invalid inputs and record boundaries.</li>
+            <li><strong>Object-Oriented Design:</strong> Separation of concerns with dedicated Model, Service, and Controller-like layers.</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div class="tech-stack-pills">
+            <span>Java 17+</span>
+            <span>OOP Architecture</span>
+            <span>Collections Framework</span>
+            <span>Data Structures</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 4: AI Creative Lab -->
+  <div id="modal-ai" class="modal-backdrop">
+    <div class="modal-dialog glass-panel">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="project-tag tag-ai">AI Innovation</span>
+        <h2>Generative AI Prompting & Visual Lab</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Overview</h4>
+          <p>A creative experimentation hub focusing on mastering prompt engineering for multi-modal generative AI models (image generators, LLMs for content hooks, and video assistance tools).</p>
+        </div>
+        <div class="modal-section">
+          <h4>Methodology</h4>
+          <ul class="modal-list">
+            <li><strong>Prompt Architecture:</strong> Structuring context, style constraints, lighting parameters, and camera angles for consistent visual output.</li>
+            <li><strong>Iterative Refinement:</strong> Refining prompts iteratively to produce aesthetic moodboards and concept art.</li>
+            <li><strong>Creative Workflow Integration:</strong> Blending AI assets into video timelines and visual storytelling layouts.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Full Modal / Printable View -->
+  <div id="modal-resume" class="modal-backdrop">
+    <div class="modal-dialog modal-dialog-lg glass-panel">
+      <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      
+      <div class="resume-modal-top-actions">
+        <button id="print-resume-btn" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          Print / Save PDF
+        </button>
+      </div>
+
+      <!-- Resume Document Container -->
+      <div class="resume-paper" id="printable-resume">
+        <div class="resume-paper-header">
+          <h1 class="resume-name">CHARASRI</h1>
+          <p class="resume-tagline">Aspiring AI Creative Designer &nbsp;|&nbsp; B.Tech CS (AI & Data Science) Student</p>
+          <div class="resume-contact-line">
+            <span>Charasri</span> •
+            <span>India</span> •
+            <span>charasri.creatives@example.com</span> •
+            <span>linkedin.com/in/charasri</span> •
+            <span>instagram.com/charasri_diaries</span>
+          </div>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">PROFESSIONAL SUMMARY</h2>
+          <p class="resume-text">
+            Third-year B.Tech CS (AI & Data Science) student blending technical programming skills with hands-on visual storytelling and content creation. Runs an Instagram content page end-to-end — shooting, editing, and publishing short-form video using AI-assisted and mobile editing tools. Building generative AI and prompting skills alongside a creative design workflow. Fast learner targeting a paid internship at the intersection of AI and creative design.
+          </p>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">EDUCATION</h2>
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <strong>B.Tech in Computer Science (Artificial Intelligence & Data Science)</strong>
+              <span>Expected Graduation: 2028</span>
+            </div>
+            <p class="resume-entry-sub">Currently in 3rd Year</p>
+          </div>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">AI & CREATIVE SKILLS</h2>
+          <ul class="resume-bullet-list">
+            <li>Edit short-form video (Reels) with clip sequencing, beat-synced cuts, transitions, on-screen text, and color styling.</li>
+            <li>Apply AI-assisted tools for content generation and creative editing; actively building prompting skills for generative AI.</li>
+            <li>Plan and shoot aesthetic photo/video content; build a cohesive visual identity across a content page.</li>
+            <li>Write hooks and captions optimized for audience engagement and shareability.</li>
+            <li>Turn raw, everyday footage into structured, story-driven content.</li>
+          </ul>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">TECHNICAL SKILLS</h2>
+          <div class="resume-skills-block">
+            <p><strong>Languages:</strong> Python, Java, SQL</p>
+            <p><strong>Web:</strong> HTML, CSS, JavaScript</p>
+            <p><strong>Core CS:</strong> Data Structures, Database Management (SQL), AI & Data Science Core</p>
+          </div>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">CONTENT CREATION EXPERIENCE</h2>
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <strong>Creator & Editor, Instagram Content Page (charasri_diaries)</strong>
+              <span>Ongoing</span>
+            </div>
+            <ul class="resume-bullet-list">
+              <li>Shoot, edit, and publish short-form video content focused on lifestyle and visual storytelling.</li>
+              <li>Edit in the Instagram Edits app using beat-matched cuts, transitions, on-screen text, and color grading.</li>
+              <li>Write captions and hooks designed to drive engagement and relatability.</li>
+              <li>Maintain a consistent visual style, building a recognizable content identity.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">PROJECTS</h2>
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <strong>Student Management System</strong>
+              <span>Java</span>
+            </div>
+            <p class="resume-entry-desc">Built a Java application to manage student records, applying core data structure concepts and object-oriented architecture.</p>
+          </div>
+
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <strong>Photography Webpage</strong>
+              <span>HTML, CSS</span>
+            </div>
+            <p class="resume-entry-desc">Designed and built a static webpage to showcase photography, applying front-end layout, grid architecture, and visual styling.</p>
+          </div>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">CERTIFICATIONS</h2>
+          <ul class="resume-bullet-list">
+            <li><strong>Java Certification</strong></li>
+            <li><strong>Python Certification</strong></li>
+          </ul>
+        </div>
+
+        <div class="resume-sec">
+          <h2 class="resume-sec-title">RELEVANT COURSEWORK</h2>
+          <p class="resume-text">
+            Data Structures &bull; AI & Data Science Core &bull; Database Management (SQL) &bull; Web Fundamentals (HTML/CSS)
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
